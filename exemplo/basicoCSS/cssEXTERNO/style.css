@@ -1,0 +1,20 @@
+body{
+    color: rgb(5, 139, 95);
+    margin: 20px;
+}
+h1{
+    color:rgb(38, 77, 51);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25pt; 
+    text-shadow: 2px 2px 2px  rgb(87, 190, 122) ;
+}
+p{
+    text-align: justify;
+    text-indent: 3em;
+}
+a{
+    color:rgb(83, 247, 137);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20pt; 
+    text-shadow: 2px 2px 2px  rgb(38, 77, 51) ;
+}

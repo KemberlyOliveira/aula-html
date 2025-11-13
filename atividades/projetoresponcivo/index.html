@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Responsivo com CSS Grid</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="layout-section">
+        <h1>Cabeçalho Principal</h1>
+    </header>
+
+    <main class="content-container">
+        <section class="content-item side-content">
+            <h2>Conteúdo Lateral</h2>
+            <p>Esta área pode conter navegação ou informações secundárias. Em telas grandes, ela ficará em uma coluna lateral.</p>
+        </section>
+        <section class="content-item main-content">
+            <h2>Área de Conteúdo Principal</h2>
+            <p>Este é o foco principal da página. O layout será adaptado usando Media Queries e CSS Grid para otimizar a visualização em diferentes tamanhos de tela.</p>
+            <p>Em telas menores (celulares), todos os blocos (cabeçalho, conteúdo lateral, principal e rodapé) se empilharão em uma única coluna, garantindo boa legibilidade.</p>
+        </section>
+        <section class="content-item side-content">
+            <h2>Conteúdo Extra</h2>
+            <p>Mais informações ou widgets podem ser colocados aqui. No layout de colunas, eles se alinham lado a lado com o conteúdo principal.</p>
+        </section>
+    </main>
+
+    <footer class="layout-section">
+        <p>&copy; 2024 Layout Responsivo. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
