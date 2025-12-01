@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>O Exexcicio deve mostrar e depois esconder o texto</h1>
+    <button onclick="mostrarEsconder()">Mostrar/Esconder</button>
+    <p id="texto" style="display:none ;" >Esse texto aparece e desa aparece</p>
+
+    <script>
+        function mostrarEsconder(){
+            const texto = document.getElementById("texto");
+
+            if(texto.style.display === "none"){
+                texto.style.display = "block";
+            }else{
+                texto.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>

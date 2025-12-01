@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/JavaScript/segundo/style.css">
+    <!-- <script src="/JavaScript/segundo/script.js"></script> -->
+</head>
+<body>
+    <h1>Experimento JavaScript</h1>
+    <p>nossa pagina interativa</p>
+    <script>
+        var n1 = Number.parseInt(prompt('Digite um número'))
+        var n2 = Number.parseInt(prompt('Digite segundo número'))
+        var media = ((n1+n2)/2)
+
+        if(media >10 || media < 0 ){
+            document.write('Erro!')
+
+        }else if(media >= 7 && media <= 10){
+            document. write('A média é' + media+ '<br>')
+            document.write('O aluno foi aprovado!')
+
+        }else if(media >= 5 && media >= 6.9 ){
+            document. write('A média é' + media+ '<br>')
+            document.write('O aluno pegoub recuperação!')
+
+        }else{
+            document. write('A média é' + media+ '<br>')
+            document.write('O aluno foi reprovado!')
+        }
+
+    </script>
+</body>
+</html>

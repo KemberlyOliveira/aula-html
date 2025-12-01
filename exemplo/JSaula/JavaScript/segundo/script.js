@@ -1,0 +1,1 @@
+console.log('depois que vc ler isso vc vai esquecer que vc ja deu.')

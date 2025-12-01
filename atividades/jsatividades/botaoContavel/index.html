@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de Cliques</title>
+</head>
+<body>
+    <h1>Crie um botão que conte quantas vezes foi clicado. Mostre o total em um parágrafo.</h1>
+
+    <button id="botao">Clique em mim</button>
+    
+    <p>Total de Cliques: <span id="contador">0</span></p> 
+
+    <script>
+        // 1. Variável de Estado: Armazena o número atual de cliques. 
+        // Inicializada em 0.
+        let totalCliques = 0;
+        
+        // 2. Anexando o Evento: Seleciona o botão usando seu ID ("botao")
+        // e adiciona um "ouvinte de evento" (event listener) para o evento "click".
+        document.getElementById("botao").addEventListener("click", function () {
+            
+            // 3. Lógica do Contador: A cada clique, incrementa a variável.
+            totalCliques++;
+            
+            // 4. Atualização da UI: Seleciona o '<span>' que exibe o contador ("contador")
+            // e atualiza seu conteúdo de texto ('textContent') com o novo valor.
+            document.getElementById("contador").textContent = totalCliques;
+        });
+
+        /*
+        * Observação: A sua implementação original no JavaScript 
+        * (usando addEventListener) é uma prática **melhor** do que usar 
+        * 'onclick="..."' diretamente no HTML, pois separa o comportamento 
+        * (JavaScript) da estrutura (HTML). O código atualizado prioriza a 
+        * implementação via addEventListener.
+        */
+    </script>
+</body>
+</html>

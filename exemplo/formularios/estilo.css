@@ -1,0 +1,35 @@
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column; /* Altera o layout para vertical */
+        align-items: flex-start; /* Alinha os itens à esquerda */
+    }
+
+    /* Mostra o botão 'hambúrguer' */
+    .toggle-button {
+        display: flex;
+    }
+
+    /* Oculta os links por padrão */
+    .navbar-links {
+        display: none;
+        width: 100%; /* Ocupa a largura total */
+    }
+
+    .navbar-links ul {
+        width: 100%;
+        flex-direction: column; /* Links em coluna */
+    }
+
+    .navbar-links li {
+        text-align: center; /* Centraliza os links */
+    }
+
+    .navbar-links li a {
+        padding: 0.5rem 1rem;
+    }
+
+    /* *CLASSE AUXILIAR (Geralmente adicionada com JS) */
+    .navbar-links.active {
+        display: flex; /* Exibe os links quando a classe 'active' é adicionada */
+    }
+}
